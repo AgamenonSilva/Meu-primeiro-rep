@@ -1,1 +1,4 @@
 # Meu-primeiro-rep
+Meu primeiro repositório de Pesquisa e Inovação
+
+Alterando meu repositório remoto.
